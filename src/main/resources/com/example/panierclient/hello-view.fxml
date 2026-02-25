@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.PanierController">
+
+    <padding>
+        <Insets top="20" bottom="20" left="20" right="20"/>
+    </padding>
+
+    <Label text="Gestion du panier"/>
+
+    <TextField fx:id="libelleField" promptText="Nom du produit"/>
+
+    <TextField fx:id="prixField" promptText="Prix"/>
+
+    <Button text="Ajouter produit" onAction="#ajouterProduit"/>
+
+</VBox>
